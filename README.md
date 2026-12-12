@@ -37,7 +37,7 @@ The next Phase 10 work begins with the isolated Kali attacker VM and Wazuh/Sysmo
 
 Nextcloud 34.0.3 file access and sync is complete on Atlas, with Tailscale private access through a canonical HTTPS hostname and Caddy, tested Restic backup and database restore, Wazuh FIM alert validation, EICAR-tested ClamAV, working 2FA and outbound email, configured Windows 11 and Windows 10 clients, and successful reboot persistence. Galaxy S25 and Tab A11 Nextcloud onboarding are intentionally deferred and are not Phase 9 blockers.
 
-**[Phase 8.5 — Linux Mint Cinnamon Workstation Migration](phases/phase-08-5-workstation-migration/README.md)** remains open but blocked until [Project Cerberus](https://github.com/scott-renny/project-cerberus-build) is funded and physically built. Phase 8.5 is a parallel hardware-dependent workstream rather than a sequential gate, so later independent phases may proceed while 8.5 remains visibly blocked.
+**[Phase 8.5 — Linux Mint Cinnamon Workstation Migration](phases/phase-08-5-workstation-migration/README.md)** remains open: [DARKSTAR-MAIN-01](https://github.com/scott-renny/project-cerberus-build) is built and operating, but legacy data migration is deferred following a no-display startup attempt on December 12, 2026. Phase 8.5 is a parallel hardware-dependent workstream rather than a sequential gate, so later independent phases may proceed while 8.5 remains visibly blocked.
 
 ## Program status
 
@@ -51,7 +51,7 @@ Nextcloud 34.0.3 file access and sync is complete on Atlas, with Tailscale priva
 | NET-WATCH network visibility | Complete |
 | Telemetry backbone | Complete |
 | Endpoint engineering | Complete |
-| Linux Mint Cinnamon workstation migration | Blocked — awaiting Cerberus hardware |
+| Linux Mint Cinnamon workstation migration | In progress — source migration deferred |
 | Nextcloud file access & sync | Complete |
 | Identity services / Active Directory lab | In progress |
 | Detection engineering | Planned |
