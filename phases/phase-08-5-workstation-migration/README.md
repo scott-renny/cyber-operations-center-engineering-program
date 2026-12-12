@@ -1,9 +1,15 @@
 # Phase 8.5 — Linux Mint Cinnamon Workstation Migration
 
-> **Status:** Planned  
+> **Status:** In progress — source migration deferred  
 > **Predecessor:** [Phase 8 — Endpoint Engineering](../phase-08-endpoint-engineering/README.md)  
 > **Successor:** Phase 9 — Nextcloud Platform  
 > **Decision:** [ADR-012 — Use Linux Mint Cinnamon](../../docs/decisions/ADR-012-linux-mint-cinnamon-primary-workstation.md)
+
+## December 12, 2026 checkpoint
+
+On 2026-12-12, the legacy Windows 10 desktop was reconnected after approximately two weeks without AC power. Fans and lights operated and faint startup activity was audible, but the monitor reported no input. POST was not confirmed. A 30-minute AC standby trial produced no improvement. A depleted CMOS battery is suspected, not diagnosed; the owner plans to verify the battery type, obtain a replacement before December 19 and retry. The migration audit is deferred; no data was transferred or sanitized. The owner plans to move peripherals to MAIN-01 and continue commissioning. Selective migration through existing Nextcloud is planned, subject to capacity and access checks; direct storage access is a fallback. Preserve original storage until migration, backup/restore and retirement gates are satisfied. Hardware disposition remains undecided.
+
+The original acceptance gates below remain open unless independently verified.
 
 ## Purpose
 
