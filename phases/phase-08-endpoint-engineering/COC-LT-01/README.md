@@ -38,3 +38,9 @@ COC-LT-01 is a roaming administrative and analysis endpoint. Its baseline assume
 ## Publication note
 
 Live addresses, keys, endpoints, account identifiers, recovery codes, device identifiers, and raw screenshots are intentionally excluded.
+
+## December 12, 2026 maintenance
+
+The laptop is now DARKSTAR-LT-01. Windows rename and reboot passed; workgroup membership was unchanged. The overlay name initially gained a numeric suffix; the administration console corrected it after the CLI setting did not. Network identity was preserved and peer connectivity passed. Docker was initially stopped, not a demonstrated rename failure. Starting Desktop restored engine access; hello-world passed before and after the upgrade from 4.101.0 to 4.102.0. Engine 29.10.1, Compose 5.8.1 and the running WSL 2 backend were observed. Floci image retained; application not exercised.
+
+A noninteractive SSH test failed with public-key denial. The existing encrypted key required a passphrase; interactive authentication passed over LAN and the private overlay without changing keys or server policy. MAIN-01 was offline; its previously configured vault-backed identity requires a fresh validation. No full endpoint audit or restore test was performed. Historical Phase 8 evidence remains unchanged.
