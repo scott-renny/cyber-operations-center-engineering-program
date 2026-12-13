@@ -92,3 +92,7 @@ Program retirement does not imply that all underlying services were shut down or
 ---
 
 Maintained as a historical portfolio by Scott Renny · [MIT License](LICENSE) · [Security policy](SECURITY.md)
+
+## December 13, 2026 repository audit
+
+The 126-file publication was inventoried: 120 text files screened for common credential signatures and relative inline Markdown file targets, and six screenshots visually reviewed. No matching credential signatures or missing relative targets were detected. Runbook/playbook status headers and indexes retain draft/planned boundaries; no standalone validation was performed. Historical risk acceptances do not transfer to DARKSTAR-GRC. External links, anchors, image metadata, full Git history and live systems were not comprehensively tested.
