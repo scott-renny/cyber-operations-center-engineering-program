@@ -1,11 +1,13 @@
 # Cyber Operations Center Engineering Program Architecture
 
 > **Version:** 1.4  
-> **Status:** Active Development
+> **Status:** Historical design at retirement (December 13, 2026)
 
 ---
 
 # Purpose
+
+This is the original COC architecture, not the current DARKSTAR deployment baseline. Implemented and planned components retain their historical meaning. See [DARKSTAR-LABS](https://github.com/scott-renny/darkstar-labs) for successor engineering.
 
 This document defines the overall architecture of the Cyber Operations Center Engineering Program.
 
