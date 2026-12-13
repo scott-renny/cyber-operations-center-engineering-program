@@ -6,6 +6,11 @@ The project follows the principles of keeping changes transparent, traceable, an
 
 ---
 
+## 2026-12-13 — Historical repository reconciliation
+
+- Clarified retirement status in architecture, roadmap, security policy and migration map.
+- Updated successor links without changing recorded phase outcomes or historical evidence.
+
 ## 2026-12-13 — Program retirement
 
 - Retired the COC program identity as DARKSTAR SYSTEMS implementation proceeds.
