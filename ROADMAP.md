@@ -1,5 +1,8 @@
 # Cyber Operations Center Engineering Program Roadmap
 
+> **Transition notice (2026-12-13):** This is inherited COC material. Historical implementation and validation statuses are preserved; current applicability must be reconciled under the [DARKSTAR-LABS transition register](docs/DARKSTAR-LABS-TRANSITION.md). No new deployment or validation is implied.
+
+
 > **Status:** Active Development  
 > **Version:** 1.9  
 > **Repository:** Cyber Operations Center Engineering Program
