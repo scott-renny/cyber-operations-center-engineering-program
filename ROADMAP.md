@@ -1,6 +1,6 @@
 # Cyber Operations Center Engineering Program Roadmap
 
-> **Status:** Active Development  
+> **Status:** Retired — historical roadmap as of December 13, 2026  
 > **Version:** 1.9  
 > **Repository:** Cyber Operations Center Engineering Program
 
@@ -88,7 +88,7 @@ If one of these items is incomplete, the phase remains in progress.
 
 ---
 
-# Current milestone
+# Milestone at retirement
 
 Phase 6 completed the production NET-WATCH deployment with device discovery, profile controls, Pi-hole enforcement, Wazuh visibility, private HTTPS access, and systemd-managed operation.
 
@@ -100,9 +100,9 @@ Phase 8.5 remains open but blocked until Project Cerberus can be funded and phys
 
 Phase 9 — File Access & Sync (Nextcloud Platform) is COMPLETE as of September 10, 2026 EDT / September 11 UTC. S25 and A11 onboarding are intentionally deferred and do not block completion.
 
-Phase 10 — Identity Services is the active primary build. The Windows Server 2025 `DC01` domain controller and Windows 11 Enterprise client now form a validated pre-attack baseline for `corp.lab.test`. The environment includes repaired and hardened AD DS/DNS, protected OU/group design, AGDLP-based workstation administration, separate everyday/admin/Tier-0 identities, Tier-0 workstation logon restrictions, a strengthened password/lockout baseline, `ms-DS-MachineAccountQuota` hardened from 10 to 0 with explicit workstation-admin delegation, a validated gMSA foundation, a deliberately isolated Kerberoastable service account, and advanced Windows audit policy. A multihomed-DC DNS issue was remediated and both Windows VMs were patched, validated, cleanly powered down and snapshotted as the pre-attack restore point. Next is the isolated Kali attacker, Wazuh/Sysmon telemetry validation, controlled identity attacks, incident-response records and Greenbone/OpenVAS vulnerability management.
+Phase 10 — Identity Services was the final primary build before retirement. The Windows Server 2025 `DC01` domain controller and Windows 11 Enterprise client now form a validated pre-attack baseline for `corp.lab.test`. The environment includes repaired and hardened AD DS/DNS, protected OU/group design, AGDLP-based workstation administration, separate everyday/admin/Tier-0 identities, Tier-0 workstation logon restrictions, a strengthened password/lockout baseline, `ms-DS-MachineAccountQuota` hardened from 10 to 0 with explicit workstation-admin delegation, a validated gMSA foundation, a deliberately isolated Kerberoastable service account, and advanced Windows audit policy. A multihomed-DC DNS issue was remediated and both Windows VMs were patched, validated, cleanly powered down and snapshotted as the pre-attack restore point. Next is the isolated Kali attacker, Wazuh/Sysmon telemetry validation, controlled identity attacks, incident-response records and Greenbone/OpenVAS vulnerability management.
 
-Phase 11 and later phases remain planned. Follow the [zero-assumed-knowledge workstation roadmap](docs/WORKSTATION-SETUP.md) and [ADR-012](docs/decisions/ADR-012-linux-mint-cinnamon-primary-workstation.md) when Phase 8.5 resumes.
+Phase 11 and later phases remain planned. Follow the [zero-assumed-knowledge workstation roadmap](docs/WORKSTATION-SETUP.md) and [ADR-012](docs/decisions/ADR-012-linux-mint-cinnamon-primary-workstation.md) as historical migration references only; the COC phase will not resume as an active program.
 
 ---
 
