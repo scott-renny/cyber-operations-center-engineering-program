@@ -75,4 +75,4 @@ Phase 6 provides a working network operations dashboard with integrated discover
 
 ## Source repository
 
-The maintained application and deployment assets are available in [scott-renny/netwatch](https://github.com/scott-renny/netwatch).
+The original application and deployment assets remain available in [scott-renny/netwatch](https://github.com/scott-renny/netwatch) as historical evidence. As of 2026-12-13, new development is planned in [DARKSTAR-NOSTROMO](https://github.com/scott-renny/darkstar-nostromo). The completed historical phase is unchanged; successor deployment requires modernization and validation.
