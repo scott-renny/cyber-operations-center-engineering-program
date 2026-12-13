@@ -1,133 +1,91 @@
-<div align="center">
+# Cyber Operations Center Engineering Program
 
-# Cyber Operations Center
-### Infrastructure · Detection · Incident Response · Identity
+**Infrastructure · Security operations · Identity · Recovery**
 
-![status: retired](https://img.shields.io/badge/status-retired-lightgrey-2563eb?style=flat-square)
-![edition: engineering program](https://img.shields.io/badge/edition-engineering%20program-22d3ee?style=flat-square)
+![Status: retired](https://img.shields.io/badge/Status-Retired-64748b?style=flat-square)
+![License: MIT](https://img.shields.io/badge/License-MIT-2563eb?style=flat-square)
 
-[Architecture](ARCHITECTURE.md) · [License](LICENSE)
+[Engineering evidence](#engineering-evidence) · [Phase record](#phase-record) · [Technical library](#technical-library) · [Current portfolio](https://scott-renny.github.io/)
 
-</div>
+> **Retired December 13, 2026.** The COC was my original structured cybersecurity and infrastructure engineering program. As the new DARKSTAR SYSTEMS environment is implemented, I have moved on from the COC as an active program. This repository preserves the original engineering history. Relevant knowledge will inform DARKSTAR-LABS; unfinished phases are not represented as completed.
 
-[Overview](#overview) · [Current milestone](#current-milestone) · [Program status](#program-status) · [Architecture](#architecture) · [Documentation map](#documentation-map) · [Engineering principles](#engineering-principles)
+## Why I built it
+
+I wanted to understand how infrastructure, endpoint security, network visibility, identity and recovery work together, rather than treating them as unrelated exercises. I built and operated a small personal environment, documented configuration decisions, investigated failures and recorded validation results.
+
+This was an enterprise-inspired personal lab, not an enterprise production SOC.
+
+## Engineering evidence
+
+![Historical COC operations overview dashboard](phases/phase-07-telemetry-backbone/evidence/04-coc-operations-overview.png)
+
+*Recorded Phase 7 dashboard — historical implementation evidence, not a live status display.*
+
+| Capability | Documented outcome |
+|---|---|
+| Linux infrastructure | Ubuntu foundation, host hardening, private HTTPS administration and container service management |
+| Network security | Private remote access, firewall controls, DNS filtering and NET-WATCH profile-based enforcement |
+| Security monitoring | Wazuh monitoring, Zeek metadata, Prometheus metrics, Grafana dashboards and Graylog aggregation |
+| Endpoint engineering | Windows and mobile baseline validation, Windows telemetry and malware remediation |
+| Recovery | Encrypted backup retention, representative restores and Nextcloud database recovery |
+| Identity | Windows Server 2025 AD DS/DNS, delegated administration, privilege separation and pre-attack snapshots |
+
+### Selected engineering decisions
+
+- **Identity:** Investigated unexpected domain-join permissions, reduced the default machine-account quota to zero and delegated workstation administration explicitly. Verified privileged workstation logon restrictions and corrected multihomed DNS registration. [Identity record](phases/phase-10-identity-services/README.md)
+- **Recovery:** Tested backup and restoration rather than assuming successful backup jobs proved recoverability. [Recovery record](phases/phase-05-backup-recovery/README.md) · [Nextcloud record](phases/phase-09-nextcloud/README.md)
+- **Observability:** Combined host/container metrics and network/security telemetry, with documented service boundaries. [Telemetry record](phases/phase-07-telemetry-backbone/README.md)
+- **Endpoint security:** Recorded baseline controls, exceptions, remediation and validation across four devices. [Endpoint record](phases/phase-08-endpoint-engineering/README.md)
+
+## Phase record
+
+These statuses describe the original COC records at retirement, not current DARKSTAR deployment or assurance.
+
+| Phase | Workstream | Recorded outcome |
+|---|---|---|
+| 00 | [Program governance](phases/phase-00-program-governance/README.md) | Complete |
+| 01 | [Foundation](phases/phase-01-foundation/README.md) | Complete |
+| 02 | [Base hardening](phases/phase-02-base-hardening/README.md) | Complete |
+| 03 | [Container platform](phases/phase-03-container-platform/README.md) | Complete |
+| 04 | [Core network security](phases/phase-04-core-network-security/README.md) | Complete |
+| 05 | [Backup and recovery](phases/phase-05-backup-recovery/README.md) | Complete |
+| 06 | [NET-WATCH](phases/phase-06-netwatch/README.md) | Complete |
+| 07 | [Telemetry backbone](phases/phase-07-telemetry-backbone/README.md) | Complete |
+| 08 | [Endpoint engineering](phases/phase-08-endpoint-engineering/README.md) | Complete |
+| 8.5 | [Workstation migration](phases/phase-08-5-workstation-migration/README.md) | Open at transition |
+| 09 | [Nextcloud](phases/phase-09-nextcloud/README.md) | Complete |
+| 10 | [Identity services](phases/phase-10-identity-services/README.md) | Pre-attack baseline validated; phase unfinished |
+| 11–25 | [Remaining roadmap](ROADMAP.md) | Planned; not completed under COC |
+
+Ten numbered phases were recorded complete (00–09). Phase 10 ended at the build/harden checkpoint; attack, detection, investigation and remediation exercises were not completed in that phase. A completed capability does not automatically validate every standalone runbook or playbook.
+
+## Technical library
+
+| Resource | Contents |
+|---|---|
+| [Architecture](ARCHITECTURE.md) and [roadmap](ROADMAP.md) | Original design and sequencing |
+| [Architecture decisions](docs/decisions/README.md) | Trade-offs and superseded decisions |
+| [Security principles](SECURITY-PRINCIPLES.md), [risk register](RISK-REGISTER.md) | Security and risk decisions |
+| [Documentation standards](DOCUMENTATION-STANDARDS.md), [data governance](docs/DATA-GOVERNANCE.md), [evidence handling](docs/EVIDENCE-HANDLING-STANDARD.md) | Documentation and evidence requirements |
+| [Device inventory](docs/DEVICE-INVENTORY.md), [secrets management](docs/SECRETS-MANAGEMENT.md), [portfolio policy](docs/PORTFOLIO-POLICY.md) | Asset and publication boundaries |
+| [Operational governance](docs/OPERATIONAL-GOVERNANCE-MAPPING.md), [change management](docs/CHANGE-MANAGEMENT-STANDARD.md), [severity](docs/SEVERITY-STANDARD.md) | Operating standards |
+| [Runbooks](runbooks/README.md), [playbooks](playbooks/README.md) | Repeatable procedures and incident response drafts |
+| [Campaigns](campaigns/README.md), [adversary-emulation standard](docs/ADVERSARY-EMULATION-STANDARD.md), [templates](templates/README.md) | Authorized exercise planning and evidence records |
+| [DFIR toolkit](docs/COC-USB2-DFIR-TOOLKIT.md) | Related field toolkit |
+| [Changelog](CHANGELOG.md) | Engineering history |
+
+Historical documents retain their original terminology and statuses. Revalidate procedures against the current environment before reuse.
+
+## What came next
+
+The COC helped establish the foundation for a more focused environment. DARKSTAR SYSTEMS separates infrastructure roles, and DARKSTAR-LABS will carry forward relevant engineering work without requiring the original COC roadmap to be completed. DARKSTAR-GRC provides governance and recovery planning.
+
+- [DARKSTAR-MAIN-01](https://github.com/scott-renny/darkstar-main-01) — Linux engineering workstation
+- [Cloud Engineering Portfolio](https://github.com/scott-renny/cloud-engineering-portfolio) — separate cloud engineering work
+- [Engineering journal](https://scott-renny.github.io/journal/) — ongoing project records
+
+Program retirement does not imply that all underlying services were shut down or that every historical control remains operational.
 
 ---
 
-> **Version:** 2.0.3  
-> **Status:** Retired — historical engineering record  
-> **License:** MIT  
-> **Maintainer:** Scott Renny
-
-> **Program retirement — December 13, 2026:** The Cyber Operations Center engineering program has been superseded as the new DARKSTAR SYSTEMS environment is implemented. Its original architecture, phase records, achievements and unfinished work are retained here as historical evidence. Relevant engineering knowledge will inform the separate DARKSTAR-LABS program. This is not a claim that every COC phase was completed or that its services were decommissioned. See the [current portfolio](https://scott-renny.github.io/).
-
-## Overview
-
-This repository documents the design, implementation, validation, and operation of an enterprise-inspired Cyber Operations Center. It is a long-term engineering program rather than a collection of disconnected labs: each phase records its objectives, requirements, implementation, evidence, operational considerations, and lessons learned.
-
-The program covers infrastructure and network security, monitoring and telemetry, endpoint engineering, detection engineering, incident response, automation, digital forensics, threat intelligence, identity, and cloud security.
-
-## Current milestone
-
-**Phase 10 — Identity Services is IN PROGRESS.**
-
-The current identity baseline uses Windows Server 2025 on `DC01` and a Windows 11 Enterprise domain client in the isolated `corp.lab.test` lab. AD DS/DNS, protected OU/group design, AGDLP-based workstation administration, separate everyday/admin/Tier-0 identities, Tier-0 workstation logon restrictions, hardened password/lockout policy, a KDS/gMSA foundation, advanced audit policy, and a deliberately isolated legacy Kerberoasting identity are implemented and validated. The default machine-account quota was reduced from 10 to 0 and workstation computer administration was explicitly delegated. A multihomed-DC DNS registration issue was also remediated before both Windows VMs were patched, validated and captured as powered-off pre-attack baseline snapshots.
-
-The next Phase 10 work begins with the isolated Kali attacker VM and Wazuh/Sysmon telemetry validation, followed by controlled identity attack exercises, investigation/remediation, incident-response documentation, and Greenbone/OpenVAS vulnerability-management practice.
-
-**Phase 9 — File Access & Sync (Nextcloud Platform) is COMPLETE — September 10, 2026 EDT / September 11 UTC.**
-
-Nextcloud 34.0.3 file access and sync is complete on Atlas, with Tailscale private access through a canonical HTTPS hostname and Caddy, tested Restic backup and database restore, Wazuh FIM alert validation, EICAR-tested ClamAV, working 2FA and outbound email, configured Windows 11 and Windows 10 clients, and successful reboot persistence. Galaxy S25 and Tab A11 Nextcloud onboarding are intentionally deferred and are not Phase 9 blockers.
-
-**[Phase 8.5 — Linux Mint Cinnamon Workstation Migration](phases/phase-08-5-workstation-migration/README.md)** remains open: [DARKSTAR-MAIN-01](https://github.com/scott-renny/project-cerberus-build) is built and operating, but legacy data migration is deferred following a no-display startup attempt on December 12, 2026. Phase 8.5 is a parallel hardware-dependent workstream rather than a sequential gate, so later independent phases may proceed while 8.5 remains visibly blocked.
-
-## Program status
-
-| Workstream | Status |
-|---|---|
-| Program governance and documentation framework | Complete |
-| Foundation and base hardening | Complete |
-| Container platform | Complete |
-| Core network and security services | Complete |
-| Backup and recovery | Complete |
-| NET-WATCH network visibility | Complete |
-| Telemetry backbone | Complete |
-| Endpoint engineering | Complete |
-| Linux Mint Cinnamon workstation migration | In progress — source migration deferred |
-| Nextcloud file access & sync | Complete |
-| Identity services / Active Directory lab | In progress |
-| Detection engineering | Planned |
-| Incident response | Planned |
-| Cloud integration | Planned |
-
-Detailed status and sequencing are maintained in [ROADMAP.md](ROADMAP.md).
-
-## Architecture
-
-The documented environment combines:
-
-- Ubuntu Server, Docker, Docker Compose, Tailscale/private access, and segmented networking
-- Grafana, Prometheus, and NET-WATCH for monitoring and observability
-- Wazuh, Zeek, Suricata, and Graylog for security operations
-- Windows Server 2025 AD DS/DNS and an isolated identity attack lab for Phase 10
-- Planned capabilities including MISP, TheHive, Cortex, Velociraptor, broader identity hardening, and cloud expansion
-
-Technology names describe the planned program architecture and do not imply completed implementation unless a phase record and validation evidence support that status. See [ARCHITECTURE.md](ARCHITECTURE.md) for the high-level design.
-
-## Documentation map
-
-### Program governance
-
-- [Roadmap](ROADMAP.md)
-- [Architecture](ARCHITECTURE.md)
-- [Security principles](SECURITY-PRINCIPLES.md)
-- [Documentation standards](DOCUMENTATION-STANDARDS.md)
-- [Risk register](RISK-REGISTER.md)
-- [Data governance](docs/DATA-GOVERNANCE.md)
-- [Device inventory](docs/DEVICE-INVENTORY.md)
-- [Secrets management](docs/SECRETS-MANAGEMENT.md)
-- [Portfolio policy](docs/PORTFOLIO-POLICY.md)
-- [Architecture decision records](docs/decisions/README.md)
-
-### Operational standards and resources
-
-- [COC USB #2 DFIR field toolkit](docs/COC-USB2-DFIR-TOOLKIT.md) — installed/read-back verified; scoped acceptance; no automatic COC enrollment.
-
-- [Operational governance mapping](docs/OPERATIONAL-GOVERNANCE-MAPPING.md)
-- [Severity standard](docs/SEVERITY-STANDARD.md)
-- [Evidence handling standard](docs/EVIDENCE-HANDLING-STANDARD.md)
-- [Change management standard](docs/CHANGE-MANAGEMENT-STANDARD.md)
-- [Adversary-emulation standard](docs/ADVERSARY-EMULATION-STANDARD.md)
-- [Runbooks](runbooks/README.md)
-- [Playbooks](playbooks/README.md)
-- [Campaigns](campaigns/README.md)
-- [Operational templates](templates/README.md)
-
-### Implementation records
-
-- [Phase 10 — Identity Services: IN PROGRESS](phases/phase-10-identity-services/README.md)
-- [Phase 9 — File Access & Sync: COMPLETE](phases/phase-09-nextcloud/README.md)
-- [Phase 0 — Program Governance](phases/phase-00-program-governance/README.md)
-- [Phase 1 — Foundation](phases/phase-01-foundation/README.md)
-- [Phase 2 — Base Hardening](phases/phase-02-base-hardening/README.md)
-- [Phase 3 — Container Platform](phases/phase-03-container-platform/README.md)
-- [Phase 4 — Core Network Security](phases/phase-04-core-network-security/README.md)
-- [Phase 5 — Backup and Recovery](phases/phase-05-backup-recovery/README.md)
-- [Phase 6 — NET-WATCH](phases/phase-06-netwatch/README.md)
-- [Phase 7 — Telemetry Backbone](phases/phase-07-telemetry-backbone/README.md)
-- [Phase 8 — Endpoint Engineering](phases/phase-08-endpoint-engineering/README.md)
-- [Phase 8.5 — Workstation Migration](phases/phase-08-5-workstation-migration/README.md)
-
-## Engineering principles
-
-The program emphasizes security by design, defense in depth, least privilege, observability, repeatable validation, resilience, automation, and documentation as a first-class engineering deliverable.
-
-A phase is complete only when its implementation, security review, validation evidence, and operational knowledge are documented.
-
-## Related cloud engineering
-
-The [Cloud Engineering Portfolio](https://github.com/scott-renny/cloud-engineering-portfolio) records completed AWS Budgets, EC2 lifecycle, Bedrock evaluation, and [Family IT Help Desk v0.1](https://github.com/scott-renny/cloud-engineering-portfolio/tree/main/aws/projects/family-it-helpdesk). These are standalone cloud outcomes; COC cloud telemetry integration remains planned. Controlled adversary testing is provided by Project Ares, an on-demand isolated virtual range hosted on Cerberus and used only when needed for security-engineering validation. They do not change COC phase acceptance or mark cloud integration complete.
-
-## Contributing and license
-
-See [CONTRIBUTING.md](CONTRIBUTING.md) for change guidelines and [CHANGELOG.md](CHANGELOG.md) for version history. This project is licensed under the [MIT License](LICENSE).
+Maintained as a historical portfolio by Scott Renny · [MIT License](LICENSE) · [Security policy](SECURITY.md)
