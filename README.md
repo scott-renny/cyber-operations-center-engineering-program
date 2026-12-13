@@ -80,8 +80,11 @@ Historical documents retain their original terminology and statuses. Revalidate 
 
 The COC helped establish the foundation for a more focused environment. DARKSTAR SYSTEMS separates infrastructure roles, and DARKSTAR-LABS will carry forward relevant engineering work without requiring the original COC roadmap to be completed. DARKSTAR-GRC provides governance and recovery planning.
 
+- [DARKSTAR-LABS](https://github.com/scott-renny/darkstar-labs) — successor engineering program
+- [Governance methodology](https://scott-renny.github.io/governance/) — public GRC showcase
+- [DARKSTAR-MEDIA](https://github.com/scott-renny/darkstar-media) — household media service domain
 - [DARKSTAR-MAIN-01](https://github.com/scott-renny/darkstar-main-01) — Linux engineering workstation
-- [Cloud Engineering Portfolio](https://github.com/scott-renny/cloud-engineering-portfolio) — separate cloud engineering work
+- [DARKSTAR-CLOUDS](https://github.com/scott-renny/darkstar-clouds) — separate cloud engineering work
 - [Engineering journal](https://scott-renny.github.io/journal/) — ongoing project records
 
 Program retirement does not imply that all underlying services were shut down or that every historical control remains operational.
