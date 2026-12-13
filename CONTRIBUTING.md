@@ -1,7 +1,7 @@
 # Contributing
 
 > **Version:** 1.0  
-> **Status:** Active Development
+> **Status:** Historical portfolio maintenance
 
 ---
 
@@ -50,6 +50,8 @@ Understanding the project's architecture and engineering philosophy helps ensure
 ---
 
 # Types of Contributions
+
+The program is retired. Corrections to historical accuracy and publication safety are welcome; new engineering belongs in DARKSTAR-LABS.
 
 Contributions may include:
 
