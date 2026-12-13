@@ -1,5 +1,7 @@
 # Playbook Index
 
+> Historical library: COC retired December 13, 2026. These drafts are not approved current incident procedures.
+
 Playbooks coordinate decisions and actions for security incidents. A playbook may move from **Planned** to **Draft** when sufficient supporting capabilities exist and the response content has been written. Promotion to **Lab Validated** requires the stated tabletop or controlled exercise, recovery proof, and sanitized evidence.
 
 ## Status model
@@ -31,7 +33,7 @@ Playbooks coordinate decisions and actions for security incidents. A playbook ma
 | PB-013 | Cloud Account Compromise | 23 | Planned | isolated cloud-lab exercise completed |
 | PB-014 | VPN Credential Exposure | 24 | Planned | revocation and replacement tested |
 
-## Current validation priorities
+## Historical validation priorities
 
 1. Conduct a tabletop for PB-003 using the validated Phase 5 restore capability while documenting endpoint and forensic gaps.
 2. Exercise PB-004 with controlled repository data, credential revocation, and clean recovery.
@@ -40,7 +42,7 @@ Playbooks coordinate decisions and actions for security incidents. A playbook ma
 
 ## Linux Mint workstation procedure integration
 
-Phase 8.5 platform mechanics are maintained in the [Cerberus Operations Runbooks](https://github.com/scott-renny/project-cerberus-build/tree/main/docs/operations). PB-003 and PB-004 govern incident decisions; the Cerberus procedures govern Linux Mint-specific containment, telemetry recovery, selective restoration, trusted rebuild, graphics recovery, and security-key recovery.
+Phase 8.5 platform mechanics are maintained in the [Cerberus Operations Runbooks](https://github.com/scott-renny/darkstar-main-01/tree/main/docs/operations). PB-003 and PB-004 govern incident decisions; the Cerberus procedures govern Linux Mint-specific containment, telemetry recovery, selective restoration, trusted rebuild, graphics recovery, and security-key recovery.
 
 Those linked procedures remain Planned until Cerberus exists and their validation gates pass. A cross-repository link does not promote either document's status.
 
