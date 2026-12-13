@@ -1,7 +1,9 @@
 # Operational Document Migration Map
 
-**Status:** Active  
+**Status:** Historical — COC retired December 13, 2026  
 **Purpose:** Track movement from legacy or conceptual material into governed COC operational documents.
+
+Relevant procedures may be reassessed under DARKSTAR-LABS; historical COC phase assignments do not authorize current deployment.
 
 ## Migration rules
 
