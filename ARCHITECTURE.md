@@ -1,5 +1,8 @@
 # Cyber Operations Center Engineering Program Architecture
 
+> **Transition notice (2026-12-13):** This is inherited COC material. Historical implementation and validation statuses are preserved; current applicability must be reconciled under the [DARKSTAR-LABS transition register](docs/DARKSTAR-LABS-TRANSITION.md). No new deployment or validation is implied.
+
+
 > **Version:** 1.4  
 > **Status:** Active Development
 
