@@ -13,7 +13,7 @@ Establish, validate, and document defense-in-depth security baselines for the pr
 
 | Workstream | Status | Documentation |
 |---|---|---|
-| COC-LT-01 | Complete | [Laptop record](COC-LT-01/README.md) |
+| DARKSTAR-LT-01 (formerly COC-LT-01) | Complete; December maintenance follow-up open | [Laptop record](COC-LT-01/README.md) |
 | COC-WS-01 | Complete with encryption exception | [Windows 10 record](COC-WS-01/README.md) |
 | Galaxy S25 | Complete; identity-key follow-up deferred | [Phone record](GALAXY-S25/README.md) |
 | Galaxy Tab A11 | Complete; NFC capability not asserted | [Tablet record](GALAXY-TAB-A11/README.md) |
@@ -27,6 +27,10 @@ Mobile labels are descriptive portfolio labels, not authoritative private invent
 - Phone and tablet baselines were operator-validated for updates, secure locking, Samsung and Android protections, permissions, recovery, and protected connectivity.
 - Platform differences and deferred identity work are documented explicitly.
 - Phase 8.5 remains separate so the old workstation is a known-good, recoverable migration source.
+
+## December 12, 2026 maintenance
+
+The Windows laptop was renamed and restarted; its remote-access device name was corrected without re-enrollment. Docker Desktop 4.102.0 passed a Linux-container smoke test. Existing key-based access to Atlas passed over LAN and the private overlay. MAIN-01 authentication remains to be retested when online. Historical Phase 8 paths and completion evidence are retained. See the [laptop maintenance record](COC-LT-01/README.md#december-12-2026-maintenance).
 
 ## Documentation
 
