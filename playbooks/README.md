@@ -1,5 +1,8 @@
 # Playbook Index
 
+> **Transition notice (2026-12-13):** This is inherited COC material. Historical implementation and validation statuses are preserved; current applicability must be reconciled under the [DARKSTAR-LABS transition register](../docs/DARKSTAR-LABS-TRANSITION.md). No new deployment or validation is implied.
+
+
 Playbooks coordinate decisions and actions for security incidents. A playbook may move from **Planned** to **Draft** when sufficient supporting capabilities exist and the response content has been written. Promotion to **Lab Validated** requires the stated tabletop or controlled exercise, recovery proof, and sanitized evidence.
 
 ## Status model
@@ -40,7 +43,7 @@ Playbooks coordinate decisions and actions for security incidents. A playbook ma
 
 ## Linux Mint workstation procedure integration
 
-Phase 8.5 platform mechanics are maintained in the [Cerberus Operations Runbooks](https://github.com/scott-renny/project-cerberus-build/tree/main/docs/operations). PB-003 and PB-004 govern incident decisions; the Cerberus procedures govern Linux Mint-specific containment, telemetry recovery, selective restoration, trusted rebuild, graphics recovery, and security-key recovery.
+Phase 8.5 platform mechanics are maintained in the [Cerberus Operations Runbooks](https://github.com/scott-renny/darkstar-main-01/tree/main/docs/operations). PB-003 and PB-004 govern incident decisions; the Cerberus procedures govern Linux Mint-specific containment, telemetry recovery, selective restoration, trusted rebuild, graphics recovery, and security-key recovery.
 
 Those linked procedures remain Planned until Cerberus exists and their validation gates pass. A cross-repository link does not promote either document's status.
 
