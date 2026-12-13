@@ -33,3 +33,7 @@ No credentials, private keys, private certificate material, live routable addres
 ## Publication limits
 
 These screenshots demonstrate service state and telemetry flow. They are not configuration backups and do not contain the secrets or complete operational values required to reproduce or access the environment.
+
+## December 13, 2026 visual review
+
+All six published screenshots were visually reviewed. No visible credentials, tokens or public IP addresses were identified. Historical host/service labels, loopback ports, generic listener values and aggregate metrics remain visible. A running Graylog input with zero traffic at capture does not alone prove end-to-end ingestion; backup age is not restore proof. Image metadata and Git history were not examined. No current operational assurance is implied.
