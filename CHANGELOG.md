@@ -6,6 +6,12 @@ The project follows the principles of keeping changes transparent, traceable, an
 
 ---
 
+## 2026-12-13 — Program retirement
+
+- Retired the COC program identity as DARKSTAR SYSTEMS implementation proceeds.
+- Reorganized the README around documented outcomes, historical evidence and unfinished work.
+- Preserved original phase records, architecture, roadmap and operational library. No service decommissioning or additional phase acceptance is implied.
+
 ## 2026-10-01 — Phase 10 pre-attack identity baseline
 
 ### Added
