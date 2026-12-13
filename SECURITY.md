@@ -26,4 +26,4 @@ Reports will be acknowledged when received, assessed for scope and impact, and h
 
 ## Supported Versions
 
-This program is under active development. Security fixes apply to the current `main` branch unless a release states otherwise.
+This program retired on December 13, 2026. Historical procedures are not supported deployment baselines. Publication safety corrections may be made on `main`; no ongoing runtime support or patch commitment is implied.
