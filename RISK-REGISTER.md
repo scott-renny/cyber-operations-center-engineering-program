@@ -1,5 +1,7 @@
 # Risk Register
 
+> Historical COC risk record at retirement. Prior acceptances and ratings do not transfer to DARKSTAR-GRC; reassess applicable risks under current governance.
+
 ## Purpose
 
 This risk register identifies technical, operational, security, documentation, and project-management risks that may affect the Cyber Operations Center Engineering Program.
@@ -70,7 +72,7 @@ The combination of likelihood and impact determines the overall risk rating.
 
 ---
 
-# Active Risk Register
+# Historical Risk Register
 
 | ID    | Risk                                                                                | Category       | Likelihood | Impact   | Rating   | Status     |
 | ----- | ----------------------------------------------------------------------------------- | -------------- | ---------- | -------- | -------- | ---------- |
