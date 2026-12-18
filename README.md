@@ -78,13 +78,14 @@ Historical documents retain their original terminology and statuses. Revalidate 
 
 ## What came next
 
-The COC helped establish the foundation for a more focused environment. DARKSTAR SYSTEMS separates infrastructure roles, and DARKSTAR-LABS will carry forward relevant engineering work without requiring the original COC roadmap to be completed. DARKSTAR-GRC provides governance and recovery planning.
+The COC helped establish the foundation for a more focused environment. DARKSTAR SYSTEMS separates infrastructure roles, and DARKSTAR-LABS carries forward relevant engineering work without requiring the original COC roadmap to be completed; it is the authoritative home for lab definitions, procedures, validation and sanitized evidence. DARKSTAR-GRC provides governance and recovery planning.
 
-- [DARKSTAR-LABS](https://github.com/scott-renny/darkstar-labs) — successor engineering program
+- [DARKSTAR-LABS](https://github.com/scott-renny/darkstar-labs) — successor engineering program and [lab catalogue](https://github.com/scott-renny/darkstar-labs/blob/main/docs/lab-catalogue.md)
 - [Governance methodology](https://scott-renny.github.io/governance/) — public GRC showcase
 - [DARKSTAR-MEDIA](https://github.com/scott-renny/darkstar-media) — household media service domain
 - [DARKSTAR-MAIN-01](https://github.com/scott-renny/darkstar-main-01) — Linux engineering workstation
-- [DARKSTAR-CLOUDS](https://github.com/scott-renny/darkstar-clouds) — separate cloud engineering work
+- [DARKSTAR-CLOUDS](https://github.com/scott-renny/darkstar-clouds) — cloud implementation and operational records; [cloud curriculum and lab procedures](https://github.com/scott-renny/darkstar-labs/blob/main/docs/cloud/LAB-CURRICULUM.md) are maintained in DARKSTAR-LABS
+- [DARKSTAR-HOST-01 planned scope](https://github.com/scott-renny/darkstar-labs/blob/main/docs/host-01-scope.md) — consolidated shared homelab services and centralized SOC/security; not commissioned
 - [Engineering journal](https://scott-renny.github.io/journal/) — ongoing project records
 
 Program retirement does not imply that all underlying services were shut down or that every historical control remains operational.
