@@ -6,6 +6,14 @@
 **Asset ID:** `coc-srv-01`  
 **Friendly name:** Atlas
 
+## December 19, 2026 — historical deferral resolved
+
+This phase is preserved as the July completion record. Suricata was the service explicitly disabled after Wi-Fi AF_PACKET disruption. Atlas v1 now uses USB Gigabit Ethernet as primary with Wi-Fi fallback; the sensor was moved to Ethernet, validated in passive IDS mode, started and enabled at boot. Initial packet capture and continued network access were verified. No whole-LAN coverage, alert ingestion or post-change reboot is claimed. The Wi-Fi-only statements and intentionally disabled status below describe the historical phase, not current operation.
+
+Household-wide Pi-hole DHCP advertisement was also deferred for availability reasons; Pi-hole was not disabled because of Wi-Fi. That deferral remains in force pending separate resilient DNS/network design acceptance. No DHCP, router or firewall changes were made. All legacy COC dashboards are slated for controlled retirement and later modernization; historical records are retained.
+
+See the [Atlas scoped acceptance record](https://github.com/scott-renny/project-atlas/blob/main/docs/evidence/atlas-v1-wired-network-and-storage-recovery-2026-12-19.md).
+
 ## Goal
 
 Establish the first integrated network and security services on Atlas while preserving household-network stability and maintaining a documented path to the future Project Olympus network architecture.
