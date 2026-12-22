@@ -101,3 +101,7 @@ The 126-file publication was inventoried: 120 text files screened for common cre
 ### NET-WATCH successor
 
 The original [NET-WATCH repository](https://github.com/scott-renny/netwatch) and Phase 6 evidence remain historical records. [DARKSTAR-NOSTROMO](https://github.com/scott-renny/darkstar-nostromo) is the separate successor for planned modernization and redeployment; no historical assurance transfers automatically.
+
+## Historical monitoring lifecycle note
+
+This repository preserves COC-era implementation. The active successor program is DARKSTAR-LABS; the Atlas Wazuh 5 clean rebuild and scoped acceptance are documented in [Project Atlas](https://github.com/scott-renny/project-atlas/blob/main/docs/evidence/atlas-v1-wazuh5-2026-12-21.md). Legacy Filebeat, transport and alert-file integrations are not current production instructions. Historical phase records remain intact.

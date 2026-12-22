@@ -80,3 +80,5 @@ Stop on scope loss, broad telemetry loss, unsafe impact, real data, uncontrolled
 | Version | Date | Author | Change |
 |---|---|---|---|
 | 0.1 | 2026-08-04 | COC Operations | Initial draft for the Phase 7 telemetry backbone |
+
+**Historical scope:** COC-era pipeline only. Current Wazuh 5 production acceptance is [recorded separately](https://github.com/scott-renny/project-atlas/blob/main/docs/evidence/atlas-v1-wazuh5-2026-12-21.md); obsolete dependencies must not be re-enabled from this runbook.

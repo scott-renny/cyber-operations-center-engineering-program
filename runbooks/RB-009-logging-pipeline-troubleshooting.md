@@ -79,3 +79,5 @@ Stop on scope loss, telemetry loss outside the affected pipeline, unsafe impact,
 | Version | Date | Author | Change |
 |---|---|---|---|
 | 0.1 | 2026-08-04 | COC Operations | Initial draft grounded in implemented logging paths |
+
+**Historical scope:** COC-era pipeline only. For the active Wazuh 5 baseline, see [Atlas acceptance](https://github.com/scott-renny/project-atlas/blob/main/docs/evidence/atlas-v1-wazuh5-2026-12-21.md); do not restore retired Filebeat or use legacy alert-file assumptions.
