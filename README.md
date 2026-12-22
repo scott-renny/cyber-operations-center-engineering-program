@@ -105,3 +105,5 @@ The original [NET-WATCH repository](https://github.com/scott-renny/netwatch) and
 ## Historical monitoring lifecycle note
 
 This repository preserves COC-era implementation. The active successor program is DARKSTAR-LABS; the Atlas Wazuh 5 clean rebuild and scoped acceptance are documented in [Project Atlas](https://github.com/scott-renny/project-atlas/blob/main/docs/evidence/atlas-v1-wazuh5-2026-12-21.md). Legacy Filebeat, transport and alert-file integrations are not current production instructions. Historical phase records remain intact.
+
+December 22 successor-era reference: [Sanitized maintenance acceptance](https://github.com/scott-renny/project-atlas/blob/main/docs/evidence/atlas-v1-production-maintenance-2026-12-22.md) documents the broader Atlas production maintenance, legacy portal retirement, scoped service continuity and governance follow-up. The original COC phases remain unchanged as historical records.
